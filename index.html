@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Simple Quote Generator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <section class="quote-card" aria-labelledby="app-title">
+        <p class="eyebrow">Daily motivation</p>
+        <h1 id="app-title">Simple Quote Generator</h1>
+        <blockquote class="quote" id="quote" cite="local quotes">
+          Loading quote...
+        </blockquote>
+        <button id="new-quote" type="button">New Quote</button>
+      </section>
+    </main>
+
+    <script type="module" src="src/app.js"></script>
+  </body>
+</html>
